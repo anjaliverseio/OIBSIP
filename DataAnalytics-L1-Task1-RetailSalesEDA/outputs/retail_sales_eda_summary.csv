@@ -1,0 +1,17 @@
+Metric,Result,Notes
+Dataset records,1000,Rows in the uploaded dataset
+Dataset columns,9,Columns in the uploaded dataset
+Missing values,0,Total missing cells across all columns
+Average customer age,41.39,Years
+Average quantity per transaction,2.51,Units
+Average transaction amount,456.0,Currency unit not specified in the dataset
+Median transaction amount,135.0,Currency unit not specified in the dataset
+Highest monthly sales,53150.0,2023-05
+Lowest full-month sales in 2023,23620.0,2023-09
+Highest quarter in complete 2023 quarters,126190.0,2023Q4
+Top revenue category,Electronics,"Revenue: 156,905"
+Female transaction share (%),51.0,510 records
+Male transaction share (%),49.0,490 records
+Correlation: Price per Unit vs Total Amount,0.85,Pearson correlation; association does not imply causation
+Correlation: Quantity vs Total Amount,0.37,Pearson correlation; association does not imply causation
+Correlation: Age vs Total Amount,-0.06,Pearson correlation; association does not imply causation

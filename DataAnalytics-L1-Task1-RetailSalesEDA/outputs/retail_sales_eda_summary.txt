@@ -1,0 +1,29 @@
+RETAIL SALES EDA — KEY FINDINGS
+======================================
+
+Dataset: 1,000 transactions and 9 columns.
+Missing values: 0 across the uploaded dataset.
+Average transaction amount: 456.00; median: 135.00.
+
+SALES TRENDS
+- Highest month: 2023-05 (53,150).
+- Lowest month in 2023: 2023-09 (23,620).
+- Highest complete quarter in 2023: 2023Q4 (126,190).
+- January 2024 contains only January records in this dataset and should not be compared with complete quarters.
+
+CUSTOMER AND CATEGORY PATTERNS
+- Largest age band by transaction count: 46-55 (229 transactions).
+- Female: 510 (51.0%); Male: 490 (49.0%).
+- Highest revenue category: Electronics (156,905).
+
+NUMERICAL RELATIONSHIPS
+- Price per Unit vs Total Amount correlation: 0.85.
+- Quantity vs Total Amount correlation: 0.37.
+- Age vs Total Amount correlation: -0.06.
+- Correlation indicates association, not causation. Total Amount is calculated using Quantity × Price per Unit.
+
+LIMITATIONS AND INTERPRETATION
+- The dataset does not specify a currency symbol; monetary values are therefore shown without assuming a currency.
+- January 2024 is a partial period relative to the complete 2023 calendar year.
+- Potential high-value outliers should be investigated, not automatically treated as errors.
+- These are descriptive findings from the provided dataset, not predictions about all retail customers.
