@@ -1,0 +1,39 @@
+RETAIL DATA CLEANING — SUMMARY
+================================
+
+Dataset and duplicate checks
+- Rows before duplicate removal (as reported in notebook): 3,060
+- Exact duplicate rows removed: 60
+- Rows after duplicate removal: 3,000
+- Exact duplicate rows remaining: 0
+
+Quantity checks
+- Valid quantity records: 2,820
+- Missing quantity records: 90
+- Negative quantity records (possible returns): 63
+- Zero quantity records (needs review): 27
+
+Unit price checks
+- Missing UnitPrice values: 90
+- Potential UnitPrice outliers identified by IQR: 36 (1.2%)
+- Normal UnitPrice records: 2,874
+- Missing UnitPrice records: 90
+- Outlier UnitPrice records: 36
+
+Categorical cleaning
+- Missing City values replaced with Unknown: 90
+- Missing Category values replaced with Unknown: 90
+- Missing PaymentMode values replaced with Unknown: 90
+- Category spellings and capitalization standardized.
+- City spacing and capitalization standardized; Bengaluru mapped to Bangalore.
+
+Date cleaning
+- Mixed-format OrderDate values converted to datetime.
+- Notebook reports zero missing dates after conversion.
+
+Important interpretation
+- Negative quantities may represent returns and should be reviewed, not automatically deleted.
+- Zero quantities require business review.
+- Potential outliers are flagged, not removed.
+- Missing Quantity and UnitPrice values remain missing; numeric imputation is not performed.
+- The notebook exports the processed data as retail_sales_cleaned.csv.
